@@ -43,3 +43,6 @@ class TestNameToCode(TestCase):
     def test_ru_tly(self) -> None:
         # from mediawiki-extensions-cldr
         self.assertEqual(name_to_code("Талышский", "ru"), "tly")
+
+    def test_no_en_wiktionary_other_names(self) -> None:
+        self.assertEqual(name_to_code("Bima", "en"), "bhp")
