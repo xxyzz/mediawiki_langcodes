@@ -11,9 +11,7 @@ Convert MediaWiki language names and language codes.
 ## Build
 
 ```
-$ python -m venv .venv
-$ source .venv/bin/activate.fish
-$ python -m pip install -U pip build
+$ uv sync --locked --extra dev
 $ make
 ```
 

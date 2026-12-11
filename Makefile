@@ -1,4 +1,4 @@
-MEDIAWIKI_TAG := 1.46.2
+MEDIAWIKI_TAG := 1.47.0
 MEDIAWIKI_CLDR_TAG := 2026.09
 
 DB_PATH := src/mediawiki_langcodes/langcodes.db
